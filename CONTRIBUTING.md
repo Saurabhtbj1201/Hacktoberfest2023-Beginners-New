@@ -5,6 +5,12 @@
 - Affiliation : Indira Gandhi Delhi Technical University for Women
 - GitHub: [AkankshaAI](https://github.com/AkankshaAI)
 
+#### Name: [Saurabh Kumar](https://github.com/Saurabhtbj1201)
+
+- Place: Greater Noida, Uttar Pradesh, India
+- Bio: Student | FullStact Developer & Data Analyst | Freshers
+- Affiliation : Galgotias University, Greater Noida, UP
+- GitHub: [Saurabh Kumar](https://github.com/Saurabhtbj1201)
 
 #### Name: [Max Muller](https://github.com/MMVonnSeek)
 
